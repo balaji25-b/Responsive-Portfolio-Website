@@ -1,0 +1,9 @@
+.about {
+  max-width: 680px;
+  margin: 40px auto;
+  line-height: 1.6;
+}
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
